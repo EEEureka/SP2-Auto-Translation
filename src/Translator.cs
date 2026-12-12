@@ -13,7 +13,7 @@ namespace SP2MultiplayerTranslator
 {
     internal enum Area { Names, Description, Chat }
 
-    [BepInPlugin(Id, "SP2 Multiplayer Translator", "0.1.1")]
+    [BepInPlugin(Id, "SP2 Multiplayer Translator", "0.1.2")]
     public sealed class Translator : BaseUnityPlugin
     {
         internal const string Id = "sp2.multiplayer.translator";
@@ -41,7 +41,7 @@ namespace SP2MultiplayerTranslator
             Service = gameObject.AddComponent<TranslationService>();
             harmony = new Harmony(Id);
             harmony.PatchAll(typeof(Translator).Assembly);
-            Logger.LogInfo("Loaded 0.1.1. Multiplayer browser and chat hooks installed.");
+            Logger.LogInfo($"Loaded {Info.Metadata.Version}. Multiplayer browser, settings panel and chat hooks installed.");
         }
 
         internal void Register(TranslationLine line) => lines.Add(line);

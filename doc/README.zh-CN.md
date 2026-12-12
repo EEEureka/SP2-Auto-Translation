@@ -4,7 +4,7 @@
 
 用自己熟悉的语言浏览 SimplePlanes 2 多人房间、阅读房主的说明和其他玩家的聊天。只需要在自己的电脑上安装，房主和其他玩家可以照常使用原版游戏。
 
-![房间列表里，测试房名显示为“一起飞翔”，右侧描述显示为“请在机场等候。”](media/room-preview.png)
+![房间列表里，测试房名显示为“一起飞翔”，右侧描述显示为“请在机场等候。”](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/media/room-preview.png)
 
 ## 安装
 
@@ -12,7 +12,7 @@
 
 | 你的情况 | 下载与安装 |
 | --- | --- |
-| 第一次装 BepInEx 插件 | 下载 `SP2-Auto-Translation-v0.1.1-win-x64.zip`，把压缩包**里面的内容**直接解压到游戏目录。完整包已包含 BepInEx 5.4.23.5 Mono x64。 |
+| 第一次装 BepInEx 插件 | 下载 `SP2-Auto-Translation-v0.1.2-win-x64.zip`，把压缩包**里面的内容**直接解压到游戏目录。完整包已包含 BepInEx 5.4.23.5 Mono x64。 |
 | 已装 BepInEx 5 Mono x64 | 只下载 `SP2MultiplayerTranslator.dll`，放入游戏的 `BepInEx/plugins/`。更新时替换同名文件。 |
 
 启动游戏，打开多人房间列表。首次使用会弹出语言选择页，之后可点房间名称表头旁的**地球图标**重新打开。[下载安装包、独立 DLL 和 SHA-256 校验文件](https://github.com/EEEureka/SP2-Auto-Translation/releases/latest)
@@ -25,11 +25,14 @@
 | --- | --- |
 | 房间列表的名称表头 | 切换所有房间名称的原文和自动翻译。 |
 | 房间描述标题旁 | 切换房主填写的描述。游戏版本和房间设置按游戏原样显示。 |
+| 飞行中 → 侧边菜单 → 多人设置（v0.1.2 起） | 名称和介绍右侧各有一个图标，可以分别切换原文和译文。两项设置与房间列表同步。房主切回原文后可以编辑介绍。 |
 | 展开的聊天框 | 输入框旁的图标控制收到的玩家消息。每条消息旁还有独立图标，可以单独查看原文或请求翻译。自己发送的消息按输入的内容发出。 |
 
 区域图标填充时，该区域已开启自动翻译。单条消息的图标填充时，当前显示译文，空心时显示原文。译文返回前可以直接阅读原文。
 
-![语言面板显示简体中文、繁體中文、한국어、ไทย等语言按钮](media/language-picker-preview.png)
+[多人设置中的原文](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/forum/media/settings-original.png) · [开启翻译后的效果](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/forum/media/settings-translated.png)
+
+![语言面板显示简体中文、繁體中文、한국어、ไทย等语言按钮](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/media/language-picker-preview.png)
 
 ## 翻译服务与断线
 

@@ -121,10 +121,10 @@ namespace SP2MultiplayerTranslator
             return icon;
         }
 
-        internal static void Switch(Widget owner, RectTransform parent, Area area, Vector2 anchor, Vector2 offset)
+        internal static void Switch(Widget owner, RectTransform parent, Area area, Vector2 anchor, Vector2 offset, float size = 32)
         {
             var app = Translator.Instance;
-            var icon = Icon(parent, anchor, offset, 32, false, () => app.Toggle(area, owner));
+            var icon = Icon(parent, anchor, offset, size, false, () => app.Toggle(area, owner));
             var control = icon.gameObject.AddComponent<AreaSwitch>();
             control.Area = area;
             control.Icon = icon;

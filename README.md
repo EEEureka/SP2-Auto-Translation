@@ -4,7 +4,7 @@
 
 Read SimplePlanes 2 multiplayer room names, room descriptions, and other players’ chat in your own language. Install the plugin on your Windows PC and choose a target language once. You can join rooms hosted by players who do not have the plugin.
 
-![The server browser displaying a translated room name and description](doc/media/room-preview.png)
+![The server browser displaying a translated room name and description](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/media/room-preview.png)
 
 ## Install
 
@@ -12,7 +12,7 @@ Close SimplePlanes 2. In Steam, right-click the game and choose **Manage → Bro
 
 | Your setup | What to download and where to put it |
 | --- | --- |
-| First BepInEx mod | Download `SP2-Auto-Translation-v0.1.1-win-x64.zip` from the release and extract its **contents** next to `SimplePlanes 2.exe`. The ZIP includes BepInEx 5.4.23.5 Mono x64. |
+| First BepInEx mod | Download `SP2-Auto-Translation-v0.1.2-win-x64.zip` from the release and extract its **contents** next to `SimplePlanes 2.exe`. The ZIP includes BepInEx 5.4.23.5 Mono x64. |
 | BepInEx 5 Mono x64 already installed | Download `SP2MultiplayerTranslator.dll` and put it in `BepInEx/plugins/`. To update, replace the existing copy. |
 
 Start the game and open the multiplayer server browser. The language picker will appear on first use. If it doesn’t appear, look for the **globe** next to the room-name heading. [Release downloads and SHA-256 checksums](https://github.com/EEEureka/SP2-Auto-Translation/releases/latest)
@@ -25,11 +25,14 @@ Pick one of the 24 listed languages or enter a Google Translate language code, s
 | --- | --- |
 | Room list | Switch all room names between the original and your selected language. |
 | Room description | Translate the host’s description. The game version and room settings stay readable as shown by the game. |
+| In flight → Side menu → Multiplayer Settings (v0.1.2+) | Use the icons beside the server name and description to switch each one separately. These switches share their settings with the server browser. Hosts can switch back to the original description to edit it. |
 | Open chat | Use the icon beside the chat input to set the default for incoming player messages. Use the icon on an individual message to check the original or translate just that message. Your own messages are sent as typed. |
 
 A filled icon marks automatic translation for that area, or a translated message. An outlined message icon means the original is showing. Text appears immediately, so you can keep browsing or chatting while a translation is in progress.
 
-![The language picker with 24 language options, a custom code field, and the English title Select Your Local Language](doc/media/language-picker-preview.png)
+[Multiplayer Settings with the original text](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/forum/media/settings-original.png) · [With translation enabled](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/forum/media/settings-translated.png)
+
+![The language picker with 24 language options, a custom code field, and the English title Select Your Local Language](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/media/language-picker-preview.png)
 
 ## Translation service and connection issues
 

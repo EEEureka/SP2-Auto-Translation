@@ -70,12 +70,13 @@ namespace SP2MultiplayerTranslator
         private TMPro.TMP_FontAsset nativeFont;
         private string source, original;
         private Func<string, string> format;
+        private Action<bool> displayChanged;
         private int version;
         private bool showing, waiting;
         private TranslationIcon icon;
 
         internal static TranslationLine Bind(TextWidget label, Area area, string source, string original,
-            Func<string, string> format = null, Choice choice = null)
+            Func<string, string> format = null, Choice choice = null, Action<bool> displayChanged = null)
         {
             var line = label.GetComponent<TranslationLine>() ?? label.gameObject.AddComponent<TranslationLine>();
             if (line.label == null) line.nativeFont = label.TextMeshPro.font;
@@ -85,6 +86,7 @@ namespace SP2MultiplayerTranslator
             line.source = source;
             line.original = original;
             line.format = format;
+            line.displayChanged = displayChanged;
             Translator.Instance.Register(line);
             line.Refresh();
             return line;
@@ -144,6 +146,7 @@ namespace SP2MultiplayerTranslator
             if (Area == Area.Names) label.Text = value;
             else label.RichText = value;
             showing = translated;
+            displayChanged?.Invoke(translated);
             if (icon != null) icon.SetFilled(translated);
         }
 

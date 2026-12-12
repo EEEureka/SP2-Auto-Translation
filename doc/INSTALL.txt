@@ -1,4 +1,4 @@
-SP2 Auto Translation 0.1.1 — Windows x64
+SP2 Auto Translation 0.1.2 — Windows x64
 
 English
 
@@ -6,6 +6,7 @@ English
 2. For a first installation, extract the contents of this ZIP alongside SimplePlanes 2.exe. If BepInEx 5 Mono x64 is already installed, copy only BepInEx/plugins/SP2MultiplayerTranslator.dll to the game's BepInEx/plugins folder.
 3. Start the game, open the multiplayer server browser, and choose your language. Click the globe to change it later.
 4. Use the translation icons for room names, room descriptions, chat defaults, or individual messages. When enabled, text is sent to Google Translate. If the service is unavailable, the original remains visible.
+5. In flight, open Multiplayer Settings in the side menu. The name and description icons share their settings with the server browser. Hosts can switch back to the original description to edit it.
 
 To uninstall, close the game and remove BepInEx/plugins/SP2MultiplayerTranslator.dll.
 
@@ -15,5 +16,6 @@ To uninstall, close the game and remove BepInEx/plugins/SP2MultiplayerTranslator
 2. 首次安装时，把本压缩包里的内容解压到 SimplePlanes 2.exe 所在目录。如果已有 BepInEx 5 Mono x64，只需把包内的 BepInEx/plugins/SP2MultiplayerTranslator.dll 复制到游戏的 BepInEx/plugins 目录。
 3. 启动游戏并打开多人房间列表，选择目标语言。之后可以点地球图标更换语言。
 4. 使用文/A 图标分别切换房名、描述、聊天默认显示方式或单条消息。启用后正文会发送给 Google 翻译，服务不可用时仍显示原文。
+5. 飞行中打开侧边菜单的多人设置，可分别切换服务器名称和介绍。开关与房间列表同步，房主切回原文后可以编辑介绍。
 
 卸载时关闭游戏，移除 BepInEx/plugins/SP2MultiplayerTranslator.dll。

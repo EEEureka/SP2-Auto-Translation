@@ -12,7 +12,7 @@
 
 | 你的情况 | 下载与安装 |
 | --- | --- |
-| 第一次装 BepInEx 插件 | 下载 `SP2-Auto-Translation-v0.1.2-win-x64.zip`，把压缩包**里面的内容**直接解压到游戏目录。完整包已包含 BepInEx 5.4.23.5 Mono x64。 |
+| 第一次装 BepInEx 插件 | 下载文件名以 `win-x64.zip` 结尾的安装包，把压缩包**里面的内容**直接解压到游戏目录。完整包已包含 BepInEx 5.4.23.5 Mono x64。 |
 | 已装 BepInEx 5 Mono x64 | 只下载 `SP2MultiplayerTranslator.dll`，放入游戏的 `BepInEx/plugins/`。更新时替换同名文件。 |
 
 启动游戏，打开多人房间列表。首次使用会弹出语言选择页，之后可点房间名称表头旁的**地球图标**重新打开。[下载安装包、独立 DLL 和 SHA-256 校验文件](https://github.com/EEEureka/SP2-Auto-Translation/releases/latest)
@@ -33,6 +33,12 @@
 [多人设置中的原文](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/forum/media/settings-original.png) · [开启翻译后的效果](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/forum/media/settings-translated.png)
 
 ![语言面板显示简体中文、繁體中文、한국어、ไทย等语言按钮](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/media/language-picker-preview.png)
+
+## 字体与缺字
+
+从 v0.1.3 起，游戏的中文字体缓存用满后会按需增加新页，无需另装 SP2 Chat Font Fix。已安装并加载 SP2 Chat Font Fix 0.2.0 或更高版本时，中文字体仍由它管理，沿用它的设置。
+
+遇到游戏字体缺少的字符时，插件会尝试用已安装的系统字体补齐。如果某种文字仍显示为方框，请安装对应的 Windows 补充字体并重启游戏。语言选择页中无法显示的语言名称会改用英文。
 
 ## 翻译服务与断线
 

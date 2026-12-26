@@ -67,7 +67,6 @@ namespace SP2MultiplayerTranslator
         internal Area Area;
         internal Choice Choice;
         private TextWidget label;
-        private TMPro.TMP_FontAsset nativeFont;
         private string source, original;
         private Func<string, string> format;
         private Action<bool> displayChanged;
@@ -79,7 +78,6 @@ namespace SP2MultiplayerTranslator
             Func<string, string> format = null, Choice choice = null, Action<bool> displayChanged = null)
         {
             var line = label.GetComponent<TranslationLine>() ?? label.gameObject.AddComponent<TranslationLine>();
-            if (line.label == null) line.nativeFont = label.TextMeshPro.font;
             line.label = label;
             line.Area = area;
             line.Choice = choice;
@@ -141,8 +139,7 @@ namespace SP2MultiplayerTranslator
 
         private void Paint(string value, bool translated)
         {
-            var font = TranslationFonts.ForText(nativeFont, value);
-            if (font != null && label.TextMeshPro.font != font) label.TextMeshPro.font = font;
+            TranslationFonts.EnsureGlyphs(label.TextMeshPro.font, value);
             if (Area == Area.Names) label.Text = value;
             else label.RichText = value;
             showing = translated;

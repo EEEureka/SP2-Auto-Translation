@@ -82,8 +82,13 @@ namespace SP2MultiplayerTranslator
             bool visible = app != null && app.Configured && app.Service.CoolingDown;
             if (Text.enabled != visible)
             {
-                if (visible) Text.text = app.Target.Value.StartsWith("zh", StringComparison.OrdinalIgnoreCase)
-                    ? "翻译暂不可用，显示原文" : "Translation unavailable · showing original";
+                if (visible)
+                {
+                    string notice = app.Target.Value.StartsWith("zh", StringComparison.OrdinalIgnoreCase)
+                        ? "翻译暂不可用，显示原文" : "Translation unavailable · showing original";
+                    TranslationFonts.EnsureGlyphs(Text.font, notice);
+                    Text.text = notice;
+                }
                 Text.enabled = visible;
             }
         }
@@ -189,9 +194,8 @@ namespace SP2MultiplayerTranslator
                 var image = cell.gameObject.AddComponent<Image>();
                 image.color = code == current ? new Color(.1f,.45f,.54f) : new Color(.18f,.24f,.29f);
                 var name = Languages[i,1];
-                var labelFont = TranslationFonts.ForText(font, name);
-                Label(Box(cell, "Name", middle, Vector2.zero, cell.sizeDelta), labelFont,
-                    TranslationFonts.ReadableName(labelFont, code, name), 18);
+                Label(Box(cell, "Name", middle, Vector2.zero, cell.sizeDelta), font,
+                    TranslationFonts.ReadableName(font, code, name), 18);
                 Button(cell, image, () => select(code));
             }
             var field = Box(panel, "CustomLanguage", middle, new Vector2(-60,-153), new Vector2(400,36));
@@ -202,8 +206,9 @@ namespace SP2MultiplayerTranslator
             var viewport = Box(field, "Viewport", middle, Vector2.zero, new Vector2(390,36));
             input.textViewport = viewport;
             input.textComponent = Label(Box(viewport, "Text", middle, Vector2.zero, viewport.sizeDelta), font, "", 16);
-            input.placeholder = Label(Box(viewport, "Hint", middle, Vector2.zero, viewport.sizeDelta),
-                font, "其他语言代码 / Other language code (e.g. hu)", 15);
+            const string hint = "其他语言代码 / Other language code (e.g. hu)";
+            TranslationFonts.EnsureGlyphs(font, hint);
+            input.placeholder = Label(Box(viewport, "Hint", middle, Vector2.zero, viewport.sizeDelta), font, hint, 15);
             input.characterLimit = 24;
             var apply = Box(panel, "ApplyCode", middle, new Vector2(207,-153), new Vector2(110,36));
             var applyImage = apply.gameObject.AddComponent<Image>();

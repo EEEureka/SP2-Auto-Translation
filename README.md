@@ -12,7 +12,7 @@ Close SimplePlanes 2. In Steam, right-click the game and choose **Manage → Bro
 
 | Your setup | What to download and where to put it |
 | --- | --- |
-| First BepInEx mod | Download `SP2-Auto-Translation-v0.1.2-win-x64.zip` from the release and extract its **contents** next to `SimplePlanes 2.exe`. The ZIP includes BepInEx 5.4.23.5 Mono x64. |
+| First BepInEx mod | Download the `win-x64.zip` package from the release and extract its **contents** next to `SimplePlanes 2.exe`. The ZIP includes BepInEx 5.4.23.5 Mono x64. |
 | BepInEx 5 Mono x64 already installed | Download `SP2MultiplayerTranslator.dll` and put it in `BepInEx/plugins/`. To update, replace the existing copy. |
 
 Start the game and open the multiplayer server browser. The language picker will appear on first use. If it doesn’t appear, look for the **globe** next to the room-name heading. [Release downloads and SHA-256 checksums](https://github.com/EEEureka/SP2-Auto-Translation/releases/latest)
@@ -33,6 +33,12 @@ A filled icon marks automatic translation for that area, or a translated message
 [Multiplayer Settings with the original text](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/forum/media/settings-original.png) · [With translation enabled](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/forum/media/settings-translated.png)
 
 ![The language picker with 24 language options, a custom code field, and the English title Select Your Local Language](https://cdn.jsdelivr.net/gh/EEEureka/SP2-Auto-Translation@8a4c59e9ed4b6e1d3627cd2f983d43cdbb076c8c/doc/media/language-picker-preview.png)
+
+## Font support
+
+Starting with v0.1.3, the game's Chinese font can add more pages as new characters appear. SP2 Chat Font Fix is optional. If version 0.2.0 or newer is loaded, it continues to manage Chinese font pages using its own settings.
+
+When the game lacks a glyph, the plugin checks installed system fonts. If a language still shows squares, install the matching Windows supplemental fonts and restart the game. If a language name cannot be rendered in the picker, it appears in English.
 
 ## Translation service and connection issues
 

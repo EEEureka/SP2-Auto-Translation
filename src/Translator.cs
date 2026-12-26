@@ -13,7 +13,8 @@ namespace SP2MultiplayerTranslator
 {
     internal enum Area { Names, Description, Chat }
 
-    [BepInPlugin(Id, "SP2 Multiplayer Translator", "0.1.2")]
+    [BepInPlugin(Id, "SP2 Multiplayer Translator", "0.1.3")]
+    [BepInDependency(NativeChineseFont.StandaloneId, BepInDependency.DependencyFlags.SoftDependency)]
     public sealed class Translator : BaseUnityPlugin
     {
         internal const string Id = "sp2.multiplayer.translator";
@@ -39,6 +40,7 @@ namespace SP2MultiplayerTranslator
             foreach (Area area in Enum.GetValues(typeof(Area)))
                 switches[(int)area] = Config.Bind("Display", area.ToString(), true, "Automatically translate this part of the multiplayer UI.");
             Service = gameObject.AddComponent<TranslationService>();
+            NativeChineseFont.Initialize(Config, Logger);
             harmony = new Harmony(Id);
             harmony.PatchAll(typeof(Translator).Assembly);
             Logger.LogInfo($"Loaded {Info.Metadata.Version}. Multiplayer browser, settings panel and chat hooks installed.");
@@ -78,8 +80,12 @@ namespace SP2MultiplayerTranslator
             });
         }
 
+        private void OnEnable() => NativeChineseFont.Enable();
+        private void OnDisable() => NativeChineseFont.Disable();
+
         private void Update()
         {
+            NativeChineseFont.Update();
             if (picker != null && (pickerOwner == null || !pickerOwner.gameObject.activeInHierarchy || Input.GetKeyDown(KeyCode.Escape)))
                 ClosePicker();
         }
@@ -93,6 +99,7 @@ namespace SP2MultiplayerTranslator
 
         private void OnDestroy()
         {
+            NativeChineseFont.Disable();
             ClosePicker();
             harmony?.UnpatchSelf();
             if (Service != null) Destroy(Service);
